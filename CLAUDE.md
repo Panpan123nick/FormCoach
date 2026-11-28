@@ -23,6 +23,6 @@ Browser app that coaches exercise form with MediaPipe pose tracking. React 19 + 
 GitHub Pages serves `docs/` at https://panpan123nick.github.io/FormCoach/.
 1. `npm test`
 2. `npm run build`
-3. Commit, then upload or push the changes to GitHub. Pages updates within a couple of minutes.
+3. Commit and `git push` (remote `origin` is `Panpan123nick/FormCoach`, signed in through `gh`). Pages updates within a couple of minutes.
 
 Confirm with the user before publishing.
