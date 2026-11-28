@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "form-coach",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "PATH=\"$HOME/.local/node/bin:$PATH\" npx vite --port 5173 --strictPort"],
+      "port": 5173
+    },
+    {
+      "name": "pages-test",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "D=/tmp/claude-1000/-home-tars--config-Claude-scratch-workspaces-927746fd-3f74-45c9-a790-f9c500326df5-9bdd2317-23d5-4fa7-98ec-28896915b9c3-scratch-2026-11-23-adca18/f76463b3-1b44-4bf0-9445-4ad4d04170ab/scratchpad/pages-root && mkdir -p $D && ln -sfn \"$PWD/docs\" $D/FitnessTracker && cd $D && python3 -m http.server 8081"],
+      "port": 8081
+    }
+  ]
+}
