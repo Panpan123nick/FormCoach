@@ -37,6 +37,29 @@ To redraw the app icons: `node scripts/make-icons.mjs`
 - [x] Phase 3 – Workout tracking (reps, plank timer, spoken cues, STOP button, plan)
 - [ ] Phase 4 – Settings (voice, language, feedback style, clear data)
 
+## Future ideas
+
+Not started. Written down so we can decide later.
+
+### 1. Live heart rate during workouts
+
+- Read heart rate from a Bluetooth chest strap or watch using the standard Heart Rate service (Web Bluetooth).
+- Show it on the workout screen. Later, maybe use it in coaching (e.g. a longer rest when heart rate is still high).
+- Must stay on-device like everything else: no accounts, no uploads.
+- Big catch: Safari on iPhone doesn't support Web Bluetooth (neither does any other iPhone browser, since they all use Safari's engine). It would only work in Chrome or Edge on Android or a laptop. Decide based on which devices I actually use.
+
+**Work:** about 1–2 days for connect + show heart rate; using it in coaching is extra, and needs care so it never sounds like medical advice.
+**Blockers:** no iPhone support at all; Apple Watch and most fitness watches don't share heart rate this way without an extra app, so in practice it needs a chest strap (e.g. Polar or Garmin).
+
+### 2. Big-screen "mirror" mode
+
+- Run Form Coach on a TV or laptop with a webcam so I see myself large while it coaches, like the Lululemon Mirror.
+- Mostly a layout change: a large camera view, big rep counter and cues readable from a few meters away.
+- Check whether the camera check and full-body check work at that distance and with a laptop webcam.
+
+**Work:** about 1 day; laptops already get a bigger counter and cues (≥900px wide), so what's left is a full-screen mirrored camera view, a full-screen button, and testing at 2–4 m.
+**Blockers:** smart-TV browsers usually can't use a camera, so "on a TV" really means a laptop plugged into the TV or a phone screen-mirrored to it (AirPlay/Chromecast); laptop webcams are lower quality, so tracking at a distance may be less accurate. Test that first.
+
 ## Where things are
 
 | Folder | What's in it |
