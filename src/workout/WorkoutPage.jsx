@@ -85,6 +85,8 @@ export default function WorkoutPage({ survey, settings }) {
                     <span className="summary-label kicker">
                       {t(AMOUNT_TEXT[item.kind], item)}
                     </span>
+                    {/* How to do it, for moves people may not know (like a wall push-up). */}
+                    <span className="plan-how">{t(`exercises.descriptions.${item.exercise}`)}</span>
                     {item.role === 'main' && item.goals.length > 0 && (
                       <span className="plan-why">
                         {t('workout.goodFor', {

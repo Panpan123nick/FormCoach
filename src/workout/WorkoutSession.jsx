@@ -263,6 +263,7 @@ export default function WorkoutSession({ plan, options, settings, language, onSt
       {stage === 'ready' && camera.status === 'running' && (
         <div className="workout-card">
           <span className="kicker">{t('workout.getReady')}</span>
+          <p className="workout-how">{t(`exercises.descriptions.${current.exercise}`)}</p>
           <p className="workout-tip">{t(`workout.position.${current.exercise}`)}</p>
           <span className="big-countdown" key={countdown}>
             {countdown}

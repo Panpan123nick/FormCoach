@@ -120,8 +120,9 @@ describe('generatePlan', () => {
 });
 
 describe('catalog', () => {
-  it.each(CATALOG.map((e) => [e.id]))('%s has a name and a get-ready tip', (id) => {
+  it.each(CATALOG.map((e) => [e.id]))('%s has a name, a description and a get-ready tip', (id) => {
     expect(en.exercises.names[id]).toBeTypeOf('string');
+    expect(en.exercises.descriptions[id]).toBeTypeOf('string');
     expect(en.workout.position[id]).toBeTypeOf('string');
   });
 });

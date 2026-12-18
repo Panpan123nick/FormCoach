@@ -296,6 +296,20 @@
       "lunges": "Lunges",
       "plank": "Plank",
       "pullUps": "Pull-ups"
+    },
+    "descriptions": {
+      "shoulderRolls": "Lift your shoulders toward your ears, then roll them back and down in slow, big circles.",
+      "catStretch": "On your hands and knees, slowly round your back up like a cat, then let it sink down.",
+      "pushups": "Hands under your shoulders, body straight from head to heels. Lower your chest toward the floor, then push back up.",
+      "kneePushups": "A push-up with your knees on the floor. Keep a straight line from head to knees as you lower your chest and push up.",
+      "wallPushups": "A push-up standing up: put your hands on a wall, bend your elbows to bring your chest toward it, then push back.",
+      "squats": "Feet shoulder-width apart. Sit your hips back and down like you're sitting in a chair, chest up, then stand back up.",
+      "gluteBridges": "On your back with knees bent, squeeze your glutes and lift your hips until your body is straight from shoulders to knees, then lower.",
+      "legRaises": "Lie on your side and lift your top leg toward the ceiling, keeping it straight, then lower it slowly.",
+      "situps": "On your back with knees bent, curl your upper body up toward your knees, then lower down slowly.",
+      "lunges": "Take a big step forward and bend both knees until your back knee is close to the floor, then push back up.",
+      "plank": "Hold your body in a straight line on your forearms and toes. Don't let your hips sag or stick up.",
+      "pullUps": "Hang from the bar, pull yourself up until your chin is over it, then lower yourself slowly."
     }
   }
 }
